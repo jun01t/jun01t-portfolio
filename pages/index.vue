@@ -9,12 +9,13 @@
             <a class="wordmark" href="#top" @click="closeMenu"
                 >jun01t<span aria-hidden="true">.</span></a
             >
-            <span class="nav-caption">ENGINEERING MEETS CREATIVITY</span>
+            <span class="nav-caption">CODE & COFFEE</span>
             <div class="desktop-links">
                 <a href="#projects"
                     >Works <span><UiArrow /></span
                 ></a>
                 <a href="#about">About</a>
+                <a href="#career">Career</a>
                 <a href="#contact" class="nav-contact"
                     >Let's talk <span><UiArrow /></span
                 ></a>
@@ -32,6 +33,7 @@
             <div id="site-menu" v-show="isMenuOpen" class="mobile-links">
                 <a href="#projects" @click="closeMenu">Works <span>01</span></a>
                 <a href="#about" @click="closeMenu">About <span>02</span></a>
+                <a href="#career" @click="closeMenu">Career <span>03</span></a>
                 <a href="#contact" @click="closeMenu"
                     >Let's talk <span><UiArrow /></span
                 ></a>
@@ -47,18 +49,18 @@
                 </div>
                 <div class="hero-layout">
                     <div class="hero-copy">
-                        <p class="eyebrow">CODE. CREATE. CONNECT.</p>
+                        <p class="eyebrow">~/jun01t  $  npm run dev</p>
                         <h1 id="hero-title">
-                            Ideas into<br /><span class="serif">something</span
+                            Coffee,<br /><span class="serif">code &amp;</span
                             ><br /><span class="last-line"
-                                >real<span class="hero-period">.</span
+                                >ideas<span class="hero-period">.</span
                                 ><span class="hero-asterisk" aria-hidden="true"
                                     >✳</span
                                 ></span
                             >
                         </h1>
                         <p class="hero-description">
-                            アイデアを、触れられるかたちに。<br />コードとクリエイティブで、日常に小さな可能性を。
+                            コーヒーを淹れて、コードを書く。<br />名古屋でWebサービスをつくる、フルスタックエンジニアのjun01tです。
                         </p>
                         <a class="primary-link" href="#projects"
                             >制作物を見る
@@ -68,31 +70,42 @@
                     </div>
                     <div
                         class="hero-art"
-                        aria-label="技術と創造性が交差する軌道を表現したグラフィック"
+                        aria-label="コードエディタを開いたノートPCと湯気の立つマグカップ"
                         role="img"
                     >
                         <div class="art-coordinate">
-                            FIG. 01 / THE CREATIVE ORBIT
+                            FIG. 01 / MY DESK
                         </div>
-                        <div class="orbit-scene" aria-hidden="true">
-                            <div class="orbit orbit-one"></div>
-                            <div class="orbit orbit-two"></div>
-                            <div class="orbit orbit-three"></div>
-                            <div class="orbit-core">
-                                <span>j<span class="core-zero">0</span>1</span>
-                            </div>
-                            <span class="orbit-point point-one"></span
-                            ><span class="orbit-point point-two"></span>
-                            <div class="art-label label-code">
-                                &lt;/&gt; <span>CODE</span>
-                            </div>
-                            <div class="art-label label-create">
-                                ✳ <span>CREATE</span>
-                            </div>
-                        </div>
+                        <svg class="desk" viewBox="0 0 520 390" aria-hidden="true">
+                            <circle cx="260" cy="192" r="174" fill="#d99161"/>
+                            <ellipse cx="261" cy="325" rx="235" ry="19" fill="#543121" opacity=".21"/>
+                            <g stroke="#38251e" stroke-width="5" stroke-linejoin="round">
+                                <rect x="63" y="79" width="331" height="223" rx="15" fill="#fff4da"/>
+                                <rect x="77" y="94" width="303" height="190" rx="5" fill="#302722"/>
+                                <path d="M32 300H424Q420 321 398 321H58Q36 321 32 300Z" fill="#fff4da"/>
+                                <path d="M192 302H265" stroke-width="9"/>
+                            </g>
+                            <g fill="#efad76">
+                                <circle cx="99" cy="112" r="4"/><circle cx="113" cy="112" r="4"/><circle cx="127" cy="112" r="4"/>
+                            </g>
+                            <g font-family="monospace" font-size="16" fill="#fff1d9">
+                                <text x="100" y="156" fill="#a8c1a0">// morning.ts</text>
+                                <text x="100" y="189"><tspan fill="#efad76">const </tspan>cup = brew()</text>
+                                <text x="100" y="220">create(cup)</text>
+                                <text x="100" y="254" fill="#efad76">❯ _</text>
+                            </g>
+                            <g stroke="#38251e" stroke-width="5" fill="#fdf1d5">
+                                <circle cx="451" cy="261" r="29"/><circle cx="451" cy="261" r="15" fill="#ebd8bd"/>
+                                <path d="M337 215H446V266C446 343 337 343 337 266Z"/>
+                                <ellipse cx="391.5" cy="215" rx="54.5" ry="14"/>
+                                <ellipse cx="392" cy="218" rx="44" ry="8" fill="#6c402d" stroke="none"/>
+                            </g>
+                            <text x="391" y="279" text-anchor="middle" font-family="monospace" font-size="24" fill="#824123">&lt;/&gt;</text>
+                            <path d="M383 189c17-19-18-25 1-49m22 49c18-20-17-26 2-52" fill="none" stroke="#fff9e9" stroke-width="6" stroke-linecap="round"/>
+                        </svg>
                         <div class="art-bottom">
-                            <span>LOGIC × INTUITION</span
-                            ><span>ALWAYS EXPLORING <UiArrow /></span>
+                            <span>NAGOYA / JP</span
+                            ><span>COFFEE BREAK</span>
                         </div>
                     </div>
                 </div>
@@ -314,12 +327,39 @@
             </section>
 
             <section
+                class="career section-shell" id="career" aria-labelledby="career-title">
+                <div class="section-topline"><span>03 / CAREER</span><span>WORK HISTORY</span></div>
+                <h2 id="career-title"><span class="serif">Career</span> 経歴</h2>
+                <ol>
+                    <li>
+                        <span>2022.10 — 現在</span>
+                        <div>
+                            <h3>フルスタックエンジニア｜自社サービス開発</h3>
+                            <p>Vue・Nuxt と Ruby on Rails を使い、講師の募集から応募者の選考までを支える採用管理システムを開発。リリース後の運用改善や、AWS 上のデータベースのバックアップ自動化も担当しています。</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span>2018 — 2022</span>
+                        <div><h3>システムエンジニア｜SES・受託開発</h3>
+                            <p>製造業からIT業界へ転職。SESと受託開発の現場で、Javaを中心にシステム開発に携わりました。</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span>2016 — 2018</span>
+                        <div><h3>生産技術｜製造業</h3>
+                            <p>製造現場で生産技術の仕事に携わり、エンジニアとしてのキャリアをスタートしました。</p>
+                        </div>
+                    </li>
+                </ol>
+            </section>
+
+            <section
                 class="contact section-shell"
                 id="contact"
                 aria-labelledby="contact-title"
             >
                 <div class="section-topline">
-                    <span>03 / GET IN TOUCH</span
+                    <span>04 / GET IN TOUCH</span
                     ><span>GOOD THINGS START WITH A CONVERSATION</span>
                 </div>
                 <div class="contact-layout">
@@ -964,3 +1004,41 @@ const currentYear = new Date().getFullYear()
 </script>
 
 <style scoped src="~/assets/css/portfolio.css"></style>
+
+<style scoped>
+:global(body), .portfolio {
+    --paper: #fcf6eb;
+    --ink: #35231d;
+    --muted: #705a4a;
+    --line: #dbccb9;
+    --lime: #f5bb80;
+    background: #fcf6eb;
+}
+.navigation, .mobile-links { background: #fcf6ebfa; }
+.hero-art {
+    background: radial-gradient(#80533729 1px, transparent 1px) 0 0 / 13px 13px, #ebd8bd;
+    border-radius: 48% 48% 6px 6px / 32% 32% 6px 6px;
+}
+.desk { position: absolute; inset: 8% 0; width: 100%; height: 84%; }
+.art-coordinate { left: 0; width: 100%; text-align: center; top: 5%; }
+.art-bottom { bottom: 5%; }
+.hero-period, .hero-asterisk, .wordmark span, .about-symbol, .eyebrow { color: #99451f; }
+.hero-description, .about-copy p { color: #614839; }
+.primary-link:hover { background: #814121; }
+.eyebrow, .nav-caption, .section-topline, .career li > span {
+    font-family: 'SFMono-Regular', Consolas, monospace;
+    text-transform: none;
+}
+.career { background: #f4e9d7; }
+.career h2 { margin: 40px 0; font-size: 16px; }
+.career .serif { font-size: clamp(54px, 6vw, 96px); margin-right: 12px; }
+.career ol { list-style: none; padding: 0; margin: 0; }
+.career li { display: grid; grid-template-columns: 28% 1fr; gap: 16px; padding: 32px 0; border-top: 1px solid var(--line); }
+.career li > span { color: #88411e; font-size: 14px; line-height: 2; }
+.career h3 { font-size: clamp(17px, 1.6vw, 24px); font-weight: 600; }
+.career p { max-width: 48em; margin-top: 12px; line-height: 2; font-size: 15px; color: #614839; }
+@media (max-width: 900px) {
+    .nav-caption { display: none; }
+    .career li { grid-template-columns: 1fr; gap: 6px; }
+}
+</style>
